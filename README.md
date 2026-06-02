@@ -1,12 +1,12 @@
 # vllm_Gateway
 
-An OpenAI-compatible API gateway that multiplexes multiple large language models over a single shared GPU pair. Built for the PKU Shougang Hospital server, where VRAM is limited and only one vLLM process can run at a time.
+An OpenAI-compatible API gateway that multiplexes multiple large language models over a single shared GPU pair. Built for the linux server, where VRAM is limited and only one vLLM process can run at a time.
 
 Callers interact with a single endpoint and specify a `model` name — the gateway handles loading the right model, queuing requests during switches, and reclaiming VRAM when the server goes idle.
 
 ## The Problem
 
-The hospital server has two GPUs with ~40 GB of usable VRAM. Running three models simultaneously is not possible. At the same time, clinical applications require access to models with different capabilities on demand:
+The linux server has two GPUs with ~40 GB of usable VRAM. Running three models simultaneously is not possible. At the same time, clinical applications require access to models with different capabilities on demand:
 
 - A fast 8B model for low-latency tasks
 - A strong 32B model for complex reasoning
