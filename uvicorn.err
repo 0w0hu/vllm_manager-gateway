@@ -1,0 +1,11 @@
+INFO:     Started server process [40444]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2026-06-01 11:01:24 INFO  [gateway] request model=- latency_ms=1 status=200
+2026-06-01 11:01:24 INFO  [gateway] request model=- latency_ms=0 status=200
+2026-06-01 11:01:24 INFO  [gateway] request model=- latency_ms=0 status=200
+2026-06-01 11:02:22 INFO  [gateway] request model=- latency_ms=0 status=200
+2026-06-01 11:02:22 INFO  [gateway] request model=- latency_ms=1 status=200
+2026-06-01 11:03:26 INFO  [gateway] request model=- latency_ms=0 status=200
+2026-06-01 11:03:27 INFO  [gateway] request model=- latency_ms=0 status=404

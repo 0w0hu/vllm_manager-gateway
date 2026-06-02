@@ -1,0 +1,20 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Logs / cache
+*.log
+.pytest_cache/
+.cache/
+tests/
+
+# Local model files
+model/
+EOF
