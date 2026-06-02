@@ -1,4 +1,4 @@
-# vllm_Gateway
+# vLLM_Gateway
 
 An OpenAI-compatible API gateway and lifecycle manager for running multiple local vLLM models behind one stable API endpoint.
 
