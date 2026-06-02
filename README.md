@@ -26,6 +26,7 @@ The Linux server has two GPUs with limited usable VRAM. Running several models s
 - A fast 8B model for low-latency tasks
 - A stronger 32B model for complex reasoning
 - A medical-specialized 4B model for clinical NLP
+- And so on based on future expansion...
 
 In private or on-premises environments, data may need to stay inside the local server. Cloud inference is not always an option.
 
@@ -200,7 +201,7 @@ Start only the gateway:
 uvicorn gateway:app --host 0.0.0.0 --port 8000
 ```
 
-The vLLM backend does not need to be started manually. The first `/v1/chat/completions` request will trigger the manager to start the required vLLM process.
+The vLLM backend does not need to be started manually. The first `/v1/chat/completions` request will trigger the manager to start the required vLLM process (If vLLM is installed).
 
 ## Open WebUI
 
